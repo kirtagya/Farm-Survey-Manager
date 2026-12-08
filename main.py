@@ -5,7 +5,11 @@ import os
 FILE_PATH = "data/farmers.csv"
 
 def total_farmers():
-    print("Total farmers: 10")
+    print("Total farmers: 11")
+
+
+def farmer():
+    print("farmers")    
 
 def add_farmer():
     name = input("Enter farmer name: ")
