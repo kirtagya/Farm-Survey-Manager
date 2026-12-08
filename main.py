@@ -6,6 +6,7 @@ FILE_PATH = "data/farmers.csv"
 
 def total_farmers():
     print("Total farmers: 10")
+
 def add_farmer():
     name = input("Enter farmer name: ")
     phone = input("Enter phone number: ")
